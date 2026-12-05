@@ -1,0 +1,182 @@
+{
+  "version": "auto-2026-12-05",
+  "season": "Chapter 8 Season 1",
+  "categories": [
+    {
+      "id": "fin",
+      "name": "Fin",
+      "image": "https://cdn.fn-api.cc/sprites/infinity/largeicon.png",
+      "items": [
+        {
+          "id": "fin_normal",
+          "name": "Fin",
+          "image": "https://cdn.fn-api.cc/sprites/infinity_variant_base/largeicon.png"
+        },
+        {
+          "id": "fin_i",
+          "name": "Fin I",
+          "image": "https://cdn.fn-api.cc/sprites/infinity_variant_i/largeicon.png"
+        }
+      ]
+    },
+    {
+      "id": "burdie",
+      "name": "Burdie",
+      "image": "https://cdn.fn-api.cc/sprites/burdee/largeicon.png",
+      "items": [
+        {
+          "id": "burdie_normal",
+          "name": "Burdie",
+          "image": "https://cdn.fn-api.cc/sprites/burdee_variant_base/largeicon.png"
+        },
+        {
+          "id": "burdie_i",
+          "name": "Burdie I",
+          "image": "https://cdn.fn-api.cc/sprites/burdee_variant_i/largeicon.png"
+        }
+      ]
+    },
+    {
+      "id": "cammo",
+      "name": "Cammo",
+      "image": "https://cdn.fn-api.cc/sprites/commando/largeicon.png",
+      "items": [
+        {
+          "id": "cammo_normal",
+          "name": "Cammo",
+          "image": "https://cdn.fn-api.cc/sprites/commando_variant_base/largeicon.png"
+        },
+        {
+          "id": "cammo_i",
+          "name": "Cammo I",
+          "image": "https://cdn.fn-api.cc/sprites/commando_variant_i/largeicon.png"
+        }
+      ]
+    },
+    {
+      "id": "specks",
+      "name": "Specks",
+      "image": "https://cdn.fn-api.cc/sprites/bookwyrm/largeicon.png",
+      "items": [
+        {
+          "id": "specks_normal",
+          "name": "Specks",
+          "image": "https://cdn.fn-api.cc/sprites/bookwyrm_variant_base/largeicon.png"
+        },
+        {
+          "id": "specks_i",
+          "name": "Specks I",
+          "image": "https://cdn.fn-api.cc/sprites/bookwyrm_variant_i/largeicon.png"
+        }
+      ]
+    },
+    {
+      "id": "durrry",
+      "name": "Durrry",
+      "image": "https://cdn.fn-api.cc/sprites/forageable/largeicon.png",
+      "items": [
+        {
+          "id": "durrry_normal",
+          "name": "Durrry",
+          "image": "https://cdn.fn-api.cc/sprites/forageable_variant_base/largeicon.png"
+        },
+        {
+          "id": "durrry_i",
+          "name": "Durrry I",
+          "image": "https://cdn.fn-api.cc/sprites/forageable_variant_i/largeicon.png"
+        }
+      ]
+    },
+    {
+      "id": "fixem",
+      "name": "Fixem",
+      "image": "https://cdn.fn-api.cc/sprites/motorhead/largeicon.png",
+      "items": [
+        {
+          "id": "fixem_normal",
+          "name": "Fixem",
+          "image": "https://cdn.fn-api.cc/sprites/motorhead_variant_base/largeicon.png"
+        },
+        {
+          "id": "fixem_i",
+          "name": "Fixem I",
+          "image": "https://cdn.fn-api.cc/sprites/motorhead_variant_i/largeicon.png"
+        }
+      ]
+    },
+    {
+      "id": "dirk",
+      "name": "Dirk",
+      "image": "https://cdn.fn-api.cc/sprites/assassin/largeicon.png",
+      "items": [
+        {
+          "id": "dirk_normal",
+          "name": "Dirk",
+          "image": "https://cdn.fn-api.cc/sprites/assassin_variant_base/largeicon.png"
+        },
+        {
+          "id": "dirk_i",
+          "name": "Dirk I",
+          "image": "https://cdn.fn-api.cc/sprites/assassin_variant_i/largeicon.png"
+        }
+      ]
+    },
+    {
+      "id": "stitchup",
+      "name": "Stitchup",
+      "image": "https://cdn.fn-api.cc/sprites/triage/largeicon.png",
+      "items": [
+        {
+          "id": "stitchup_normal",
+          "name": "Stitchup",
+          "image": "https://cdn.fn-api.cc/sprites/triage_variant_base/largeicon.png"
+        },
+        {
+          "id": "stitchup_i",
+          "name": "Stitchup I",
+          "image": "https://cdn.fn-api.cc/sprites/triage_variant_i/largeicon.png"
+        }
+      ]
+    },
+    {
+      "id": "nox",
+      "name": "Nox",
+      "image": "https://cdn.fn-api.cc/sprites/nox/largeicon.png",
+      "items": [
+        {
+          "id": "nox_normal",
+          "name": "Nox",
+          "image": "https://cdn.fn-api.cc/sprites/nox_variant_base/largeicon.png"
+        },
+        {
+          "id": "nox_i",
+          "name": "Nox I",
+          "image": "https://cdn.fn-api.cc/sprites/nox_variant_i/largeicon.png"
+        },
+        {
+          "id": "nox_specialevent",
+          "name": "Nox Special Event",
+          "image": "https://cdn.fn-api.cc/sprites/nox_variant_special/largeicon.png"
+        }
+      ]
+    },
+    {
+      "id": "maddival",
+      "name": "Maddival",
+      "image": "https://cdn.fn-api.cc/sprites/knight/largeicon.png",
+      "items": [
+        {
+          "id": "maddival_normal",
+          "name": "Maddival",
+          "image": "https://cdn.fn-api.cc/sprites/knight_variant_base/largeicon.png"
+        },
+        {
+          "id": "maddival_i",
+          "name": "Maddival I",
+          "image": "https://cdn.fn-api.cc/sprites/knight_variant_i/largeicon.png"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-05T22:49:22.024Z"
+}

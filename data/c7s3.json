@@ -1,6 +1,6 @@
 {
-  "version": "auto-2026-11-09",
-  "updatedAt": "2026-11-09T15:06:59.717Z",
+  "version": "auto-2026-12-05",
+  "updatedAt": "2026-12-05T22:49:22.021Z",
   "season": "Chapter 7 Season 3",
   "categories": [
     {
@@ -134,12 +134,6 @@
           "id": "fire_gummy",
           "name": "Fire Gummy",
           "image": "https://cdn.fn-api.cc/sprites/spitfire_variation_candy/largeicon.png",
-          "released": true
-        },
-        {
-          "id": "fire_holofoil",
-          "name": "Fire Holofoil",
-          "image": "https://cdn.fn-api.cc/sprites/spitfire_variation_holofoil/largeicon.png",
           "released": true
         },
         {
@@ -686,12 +680,6 @@
           "released": true
         },
         {
-          "id": "grim_gem",
-          "name": "Grim Gem",
-          "image": "https://cdn.fn-api.cc/sprites/grimsprite_variant_gem/largeicon.png",
-          "released": true
-        },
-        {
           "id": "grim_gold",
           "name": "Grim Gold",
           "image": "https://cdn.fn-api.cc/sprites/grimsprite_variant_gold/largeicon.png",
@@ -701,12 +689,6 @@
           "id": "grim_gummy",
           "name": "Grim Gummy",
           "image": "https://cdn.fn-api.cc/sprites/grimsprite_variant_candy/largeicon.png",
-          "released": true
-        },
-        {
-          "id": "grim_holofoil",
-          "name": "Grim Holofoil",
-          "image": "https://cdn.fn-api.cc/sprites/grimsprite_variant_holofoil/largeicon.png",
           "released": true
         }
       ]
@@ -815,30 +797,6 @@
           "id": "llama_normal",
           "name": "Llama",
           "image": "https://cdn.fn-api.cc/sprites/llamasprite_variant_a/largeicon.png",
-          "released": true
-        },
-        {
-          "id": "llama_galaxy",
-          "name": "Llama Galaxy",
-          "image": "https://cdn.fn-api.cc/sprites/llamasprite_variant_galaxy/largeicon.png",
-          "released": true
-        },
-        {
-          "id": "llama_gem",
-          "name": "Llama Gem",
-          "image": "https://cdn.fn-api.cc/sprites/llamasprite_variant_gem/largeicon.png",
-          "released": true
-        },
-        {
-          "id": "llama_gold",
-          "name": "Llama Gold",
-          "image": "https://cdn.fn-api.cc/sprites/llamasprite_variant_gold/largeicon.png",
-          "released": true
-        },
-        {
-          "id": "llama_gummy",
-          "name": "Llama Gummy",
-          "image": "https://cdn.fn-api.cc/sprites/llamasprite_variant_candy/largeicon.png",
           "released": true
         }
       ]
