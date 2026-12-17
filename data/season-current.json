@@ -1,5 +1,5 @@
 {
-  "version": "auto-2026-12-05",
+  "version": "auto-2026-12-17",
   "season": "Chapter 8 Season 1",
   "categories": [
     {
@@ -149,6 +149,11 @@
           "image": "https://cdn.fn-api.cc/sprites/nox_variant_base/largeicon.png"
         },
         {
+          "id": "nox_frozen",
+          "name": "Nox Frozen",
+          "image": "https://cdn.fn-api.cc/sprites/nox_variant_frozen/largeicon.png"
+        },
+        {
           "id": "nox_i",
           "name": "Nox I",
           "image": "https://cdn.fn-api.cc/sprites/nox_variant_i/largeicon.png"
@@ -176,7 +181,75 @@
           "image": "https://cdn.fn-api.cc/sprites/knight_variant_i/largeicon.png"
         }
       ]
+    },
+    {
+      "id": "snowbud",
+      "name": "Snowbud",
+      "image": "https://cdn.fn-api.cc/sprites/snowman/largeicon.png",
+      "items": [
+        {
+          "id": "snowbud_normal",
+          "name": "Snowbud",
+          "image": "https://cdn.fn-api.cc/sprites/snowman_variant_base/largeicon.png"
+        },
+        {
+          "id": "snowbud_i",
+          "name": "Snowbud I",
+          "image": "https://cdn.fn-api.cc/sprites/snowman_variant_i/largeicon.png"
+        }
+      ]
+    },
+    {
+      "id": "chiri",
+      "name": "Chiri",
+      "image": "https://cdn.fn-api.cc/sprites/cheer/largeicon.png",
+      "items": [
+        {
+          "id": "chiri_normal",
+          "name": "Chiri",
+          "image": "https://cdn.fn-api.cc/sprites/cheer_variant_base/largeicon.png"
+        },
+        {
+          "id": "chiri_i",
+          "name": "Chiri I",
+          "image": "https://cdn.fn-api.cc/sprites/cheer_variant_i/largeicon.png"
+        }
+      ]
+    },
+    {
+      "id": "glitch",
+      "name": "Glitch",
+      "image": "https://cdn.fn-api.cc/sprites/glitchsprite/largeicon.png",
+      "items": [
+        {
+          "id": "glitch_normal",
+          "name": "Glitch",
+          "image": "https://cdn.fn-api.cc/sprites/glitchsprite_variant_base/largeicon.png"
+        },
+        {
+          "id": "glitch_i",
+          "name": "Glitch I",
+          "image": "https://cdn.fn-api.cc/sprites/glitchsprite_variant_i/largeicon.png"
+        }
+      ]
+    },
+    {
+      "id": "pepp",
+      "name": "Pepp",
+      "image": "https://cdn.fn-api.cc/sprites/habanero/largeicon.png",
+      "items": [
+        {
+          "id": "pepp_normal",
+          "name": "Pepp",
+          "image": "https://cdn.fn-api.cc/sprites/habanero_variant_base/largeicon.png"
+        },
+        {
+          "id": "pepp_i",
+          "name": "Pepp I",
+          "image": "https://cdn.fn-api.cc/sprites/habanero_variant_i/largeicon.png"
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-05T22:49:22.024Z"
+  "updatedAt": "2026-12-17T19:44:12.125Z"
 }
