@@ -1,5 +1,5 @@
 {
-  "version": "auto-2026-12-17",
+  "version": "auto-2026-12-18",
   "season": "Chapter 8 Season 1",
   "categories": [
     {
@@ -154,11 +154,6 @@
           "image": "https://cdn.fn-api.cc/sprites/nox_variant_frozen/largeicon.png"
         },
         {
-          "id": "nox_i",
-          "name": "Nox I",
-          "image": "https://cdn.fn-api.cc/sprites/nox_variant_i/largeicon.png"
-        },
-        {
           "id": "nox_specialevent",
           "name": "Nox Special Event",
           "image": "https://cdn.fn-api.cc/sprites/nox_variant_special/largeicon.png"
@@ -251,5 +246,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-17T19:44:12.125Z"
+  "updatedAt": "2026-12-18T21:57:08.233Z"
 }
