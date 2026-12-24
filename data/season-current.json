@@ -13,6 +13,11 @@
           "image": "https://cdn.fn-api.cc/sprites/infinity_variant_base/largeicon.png"
         },
         {
+          "id": "fin_frozen",
+          "name": "Fin Frozen",
+          "image": "https://cdn.fn-api.cc/sprites/infinity_variant_frozen/largeicon.png"
+        },
+        {
           "id": "fin_i",
           "name": "Fin I",
           "image": "https://cdn.fn-api.cc/sprites/infinity_variant_i/largeicon.png"
@@ -28,6 +33,11 @@
           "id": "burdie_normal",
           "name": "Burdie",
           "image": "https://cdn.fn-api.cc/sprites/burdee_variant_base/largeicon.png"
+        },
+        {
+          "id": "burdie_frozen",
+          "name": "Burdie Frozen",
+          "image": "https://cdn.fn-api.cc/sprites/burdee_variant_frozen/largeicon.png"
         },
         {
           "id": "burdie_i",
@@ -47,6 +57,11 @@
           "image": "https://cdn.fn-api.cc/sprites/commando_variant_base/largeicon.png"
         },
         {
+          "id": "cammo_frozen",
+          "name": "Cammo Frozen",
+          "image": "https://cdn.fn-api.cc/sprites/commando_variant_frozen/largeicon.png"
+        },
+        {
           "id": "cammo_i",
           "name": "Cammo I",
           "image": "https://cdn.fn-api.cc/sprites/commando_variant_i/largeicon.png"
@@ -62,6 +77,11 @@
           "id": "specks_normal",
           "name": "Specks",
           "image": "https://cdn.fn-api.cc/sprites/bookwyrm_variant_base/largeicon.png"
+        },
+        {
+          "id": "specks_frozen",
+          "name": "Specks Frozen",
+          "image": "https://cdn.fn-api.cc/sprites/bookwyrm_variant_frozen/largeicon.png"
         },
         {
           "id": "specks_i",
@@ -103,6 +123,11 @@
           "image": "https://cdn.fn-api.cc/sprites/motorhead_variant_base/largeicon.png"
         },
         {
+          "id": "fixem_frozen",
+          "name": "Fixem Frozen",
+          "image": "https://cdn.fn-api.cc/sprites/motorhead_variant_frozen/largeicon.png"
+        },
+        {
           "id": "fixem_i",
           "name": "Fixem I",
           "image": "https://cdn.fn-api.cc/sprites/motorhead_variant_i/largeicon.png"
@@ -120,6 +145,11 @@
           "image": "https://cdn.fn-api.cc/sprites/assassin_variant_base/largeicon.png"
         },
         {
+          "id": "dirk_frozen",
+          "name": "Dirk Frozen",
+          "image": "https://cdn.fn-api.cc/sprites/assassin_variant_frozen/largeicon.png"
+        },
+        {
           "id": "dirk_i",
           "name": "Dirk I",
           "image": "https://cdn.fn-api.cc/sprites/assassin_variant_i/largeicon.png"
@@ -135,6 +165,11 @@
           "id": "stitchup_normal",
           "name": "Stitchup",
           "image": "https://cdn.fn-api.cc/sprites/triage_variant_base/largeicon.png"
+        },
+        {
+          "id": "stitchup_frozen",
+          "name": "Stitchup Frozen",
+          "image": "https://cdn.fn-api.cc/sprites/triage_variant_frozen/largeicon.png"
         },
         {
           "id": "stitchup_i",
@@ -176,6 +211,11 @@
           "image": "https://cdn.fn-api.cc/sprites/knight_variant_base/largeicon.png"
         },
         {
+          "id": "maddival_frozen",
+          "name": "Maddival Frozen",
+          "image": "https://cdn.fn-api.cc/sprites/knight_variant_frozen/largeicon.png"
+        },
+        {
           "id": "maddival_i",
           "name": "Maddival I",
           "image": "https://cdn.fn-api.cc/sprites/knight_variant_i/largeicon.png"
@@ -215,6 +255,11 @@
           "image": "https://cdn.fn-api.cc/sprites/cheer_variant_base/largeicon.png"
         },
         {
+          "id": "chiri_frozen",
+          "name": "Chiri Frozen",
+          "image": "https://cdn.fn-api.cc/sprites/cheer_variant_frozen/largeicon.png"
+        },
+        {
           "id": "chiri_i",
           "name": "Chiri I",
           "image": "https://cdn.fn-api.cc/sprites/cheer_variant_i/largeicon.png"
@@ -230,6 +275,11 @@
           "id": "glitch_normal",
           "name": "Glitch",
           "image": "https://cdn.fn-api.cc/sprites/glitchsprite_variant_base/largeicon.png"
+        },
+        {
+          "id": "glitch_frozen",
+          "name": "Glitch Frozen",
+          "image": "https://cdn.fn-api.cc/sprites/glitchsprite_variant_frozen/largeicon.png"
         },
         {
           "id": "glitch_i",
@@ -249,6 +299,11 @@
           "image": "https://cdn.fn-api.cc/sprites/habanero_variant_base/largeicon.png"
         },
         {
+          "id": "pepp_frozen",
+          "name": "Pepp Frozen",
+          "image": "https://cdn.fn-api.cc/sprites/habanero_variant_frozen/largeicon.png"
+        },
+        {
           "id": "pepp_i",
           "name": "Pepp I",
           "image": "https://cdn.fn-api.cc/sprites/habanero_variant_i/largeicon.png"
@@ -256,5 +311,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-24T18:42:55.232Z"
+  "updatedAt": "2026-12-24T22:49:21.217Z"
 }
