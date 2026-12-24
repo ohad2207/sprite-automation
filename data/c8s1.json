@@ -1,5 +1,5 @@
 {
-  "version": "auto-2026-12-18",
+  "version": "auto-2026-12-24",
   "season": "Chapter 8 Season 1",
   "categories": [
     {
@@ -79,6 +79,11 @@
           "id": "durrry_normal",
           "name": "Durrry",
           "image": "https://cdn.fn-api.cc/sprites/forageable_variant_base/largeicon.png"
+        },
+        {
+          "id": "durrry_frozen",
+          "name": "Durrry Frozen",
+          "image": "https://cdn.fn-api.cc/sprites/forageable_variant_frozen/largeicon.png"
         },
         {
           "id": "durrry_i",
@@ -188,6 +193,11 @@
           "image": "https://cdn.fn-api.cc/sprites/snowman_variant_base/largeicon.png"
         },
         {
+          "id": "snowbud_frozen",
+          "name": "Snowbud Frozen",
+          "image": "https://cdn.fn-api.cc/sprites/snowman_variant_frozen/largeicon.png"
+        },
+        {
           "id": "snowbud_i",
           "name": "Snowbud I",
           "image": "https://cdn.fn-api.cc/sprites/snowman_variant_i/largeicon.png"
@@ -246,5 +256,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-18T21:57:08.233Z"
+  "updatedAt": "2026-12-24T18:42:55.232Z"
 }
